@@ -28,7 +28,6 @@ jobs:
       - uses: kollalabs/actions/setup-go@v1
         name: Set up Go
         with:
-          free-disk-space: "false"
           key-prefix: go-cache-go-${{ github.job }}-${{ matrix.go-version }}
           go-version: ${{ matrix.go-version }}
 
